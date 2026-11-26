@@ -1,77 +1,47 @@
-<!-- Header Banner (Capsule Render) -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" alt="Header" />
+
+# Hi, I'm theaceem 👋
+
+**Network Automation • Python • Game Modding**
+
+![vc](https://count.getloli.com/@aceemovixh?theme=rule34&padding=7&offset=0&align=center&scale=1.0&pixelated=0&darkmode=1&prefix=0)
+
 </div>
 
-<!-- Typing Animation & Badges -->
-<div align="center">
-  <p>
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </p>
-  <p>
-    <img src="https://shields.io" alt="Location" />
-    <img src="https://hitscounter.dev" alt="Visitors" />
-  </p>
-</div>
+  
+  
+---
 
-<br />
-
-<!-- Tech Stack (Skill Icons) -->
-<div align="center">
-  <h3>Tech Stack</h3>
-  <p>
-    <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev" alt="Python, JavaScript, HTML, CSS, Linux, Git, After Effects, Figma" />
-    </a>
-  </p>
-</div>
-
-<br />
-
-<!-- Projects Grid -->
-<h3 align="center">Projects</h3>
+### Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com">RouterForge</a></h4>
-      <p>Automated turnkey VPN router configurator for <b>OpenWrt 25.x</b>. Handles SSH provisioning, SHA-256 verified backups, Podkop/VLESS routing, and Wi-Fi setup out of the box.</p>
-      <p>
-        <code>Python</code> <code>OpenWrt</code> <code>Paramiko</code> <code>SSH</code>
-      </p>
+      <a href="https://github.com"><b>RouterForge</b></a>
+      <br><br>
+      Automated turnkey VPN router configurator for <b>OpenWrt 25.x</b>. Handles SSH provisioning, SHA-256 verified backups, Podkop/VLESS routing, and Wi-Fi setup out of the box.
+      <br><br>
+      <code>Python</code> <code>OpenWrt</code> <code>Paramiko</code> <code>SSH</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com">Tolya Summer ULTRAKILL UST</a></h4>
-      <p>Custom soundtrack pack (UST) for <b>ULTRAKILL</b> featuring music by Tolya Summer.</p>
-      <p>
-        <code>ULTRAKILL</code> <code>BepInEx</code> <code>UST</code>
-      </p>
+      <a href="https://github.com"><b>Tolya Summer ULTRAKILL UST</b></a>
+      <br><br>
+      Custom soundtrack pack (UST) for <b>ULTRAKILL</b> featuring music by Tolya Summer. Ready-to-use build designed for quick installation via BepInEx and UST Manager.
+      <br><br>
+      <code>ULTRAKILL</code> <code>BepInEx</code> <code>UST</code>
     </td>
   </tr>
 </table>
 
-<br />
+<br>
 
-<!-- GitHub Stats & Streak -->
+
+
+---
+
+### Tech Stack
 <div align="center">
-  <h3>GitHub Analytics</h3>
-  <p>
-    <img src="https://vercel.app" height="165" alt="GitHub Stats" />
-    <img src="https://demolab.com" height="165" alt="GitHub Streak" />
-  </p>
-  <p>
-    <img src="https://vercel.app" alt="Top Languages" />
-  </p>
-</div>
 
-<br />
+[![My Skills ](https://skillicons.dev/icons?i=js,html,css,python,ae,bots,figma,vscode)](https://skillicons.dev)
 
-<!-- 31-Day Activity Graph -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Contribution Graph" />
-</div>
 
-<!-- Footer Banner -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Footer" />
-</div>
