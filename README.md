@@ -1,6 +1,13 @@
+<!-- Header Banner (Capsule Render) -->
 <div align="center">
-  <h1>hello</h1>
-  <p>small dev from rostov-on-don. makin' my small projects</p>
+  <img src="https://vercel.app" width="100%" alt="Header" />
+</div>
+
+<!-- Typing Animation & Badges -->
+<div align="center">
+  <p>
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </p>
   <p>
     <img src="https://shields.io" alt="Location" />
     <img src="https://hitscounter.dev" alt="Visitors" />
@@ -9,26 +16,25 @@
 
 <br />
 
+<!-- Tech Stack (Skill Icons) -->
 <div align="center">
   <h3>Tech Stack</h3>
   <p>
-    <img src="https://simpleicons.org" width="28" height="28" alt="Python" />&nbsp;&nbsp;&nbsp;
-    <img src="https://simpleicons.org" width="28" height="28" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
-    <img src="https://simpleicons.org" width="28" height="28" alt="HTML5" />&nbsp;&nbsp;&nbsp;
-    <img src="https://simpleicons.org" width="28" height="28" alt="CSS3" />&nbsp;&nbsp;&nbsp;
-    <img src="https://simpleicons.org" width="28" height="28" alt="Linux" />&nbsp;&nbsp;&nbsp;
-    <img src="https://simpleicons.org" width="28" height="28" alt="Git" />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev" alt="Python, JavaScript, HTML, CSS, Linux, Git, After Effects, Figma" />
+    </a>
   </p>
 </div>
 
 <br />
 
+<!-- Projects Grid -->
 <h3 align="center">Projects</h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/theaceem/RouterForge">RouterForge</a></h4>
+      <h4><a href="https://github.com">RouterForge</a></h4>
       <p>Automated turnkey VPN router configurator for <b>OpenWrt 25.x</b>. Handles SSH provisioning, SHA-256 verified backups, Podkop/VLESS routing, and Wi-Fi setup out of the box.</p>
       <p>
         <code>Python</code> <code>OpenWrt</code> <code>Paramiko</code> <code>SSH</code>
@@ -46,6 +52,26 @@
 
 <br />
 
-<p align="center">
-  <sub>to be continued...</sub>
-</p>
+<!-- GitHub Stats & Streak -->
+<div align="center">
+  <h3>GitHub Analytics</h3>
+  <p>
+    <img src="https://vercel.app" height="165" alt="GitHub Stats" />
+    <img src="https://demolab.com" height="165" alt="GitHub Streak" />
+  </p>
+  <p>
+    <img src="https://vercel.app" alt="Top Languages" />
+  </p>
+</div>
+
+<br />
+
+<!-- 31-Day Activity Graph -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" alt="Contribution Graph" />
+</div>
+
+<!-- Footer Banner -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" alt="Footer" />
+</div>
