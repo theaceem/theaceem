@@ -17,7 +17,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com"><b>RouterForge</b></a>
+      <a href="https://github.com/theaceem/RouterForge="><b>RouterForge</b></a>
       <br><br>
       Automated turnkey VPN router configurator for <b>OpenWrt 25.x</b>. Handles SSH provisioning, SHA-256 verified backups, Podkop/VLESS routing, and Wi-Fi setup out of the box.
       <br><br>
