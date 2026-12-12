@@ -19,7 +19,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/theaceem/RouterForge"><b>RouterForge</b></a>
       <br><br>
-      Automated turnkey VPN router configurator for <b>OpenWrt 25.x</b>. Handles SSH provisioning, SHA-256 verified backups, Podkop/VLESS routing, and Wi-Fi setup out of the box.
+      Automated turnkey VPN router configurator for <b>OpenWrt 25.x</b>. Handles SSH provisioning, SHA-256 verified backups, Podkop/Forkop/VLESS routing, and Wi-Fi setup out of the box.
       <br><br>
       <code>Python</code> <code>OpenWrt</code> <code>Paramiko</code> <code>SSH</code>
     </td>
